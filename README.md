@@ -100,3 +100,7 @@ docker buildx build --platform linux/amd64 \
 ```
 
 Verify the published manifest digest before promoting the release to `cu130`.
+
+## Citation
+
+If you use `vllm-iquest-q1` or IQuest-Q1, please cite the [IQuest-Q1 technical report](https://arxiv.org/abs/2610.30949). Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff).
